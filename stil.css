@@ -48,7 +48,3 @@ main li { margin-bottom: 6px; }
 .fuss .breite { padding-block: 20px 32px; }
 .fuss nav { display: flex; flex-wrap: wrap; gap: 0 20px; }
 .fuss nav a { min-height: 44px; display: flex; align-items: center; }
-.sprachwahl { margin: 0 0 24px; background: var(--flaeche); border: 1px solid var(--rand); border-radius: 16px; }
-.sprachwahl summary { min-height: 48px; display: flex; align-items: center; padding: 0 16px; font-weight: 600; }
-main .sprachwahl .sprachen { padding: 0 16px 8px; margin: 0; }
-main .sprachwahl li { margin: 0; }
